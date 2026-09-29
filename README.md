@@ -1,4 +1,4 @@
-# GraphRDI: Dynamic RNA Structure Modeling for RNA–Drug Interaction Prediction
+# Dynamic RNA structure modeling enables accurate prediction of RNA-targeted small molecules
 
 GraphRDI is a graph-based deep learning framework for predicting RNA–drug interactions (RDIs). It integrates dynamic RNA secondary-structure graph construction, drug molecular graph encoding, RNA sequence descriptors, drug fingerprints, and dual-stream graph attention networks to support RDI prediction across multiple RNA types and benchmark scenarios.
 
