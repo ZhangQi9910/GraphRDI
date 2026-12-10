@@ -410,4 +410,5 @@ Dynamic RNA structure modeling enables accurate prediction of RNA-targeted small
 
 ## 12. Contact
 
-For questions about the method or implementation, please contact the corresponding author listed in the manuscript or open an issue in the project repository.
+If you have any questions about the code or the paper, you can contact me.
+ Email: [225106011307@njiust.edu.cn](mailto:225106011307@njiust.edu.cn)
